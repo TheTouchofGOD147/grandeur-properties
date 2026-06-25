@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Listings | Grandeur Properties</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <span>Grandeur</span>
+      <small>Properties</small>
+    </a>
+
+    <nav class="navbar">
+      <div class="nav-item">
+        <a href="#">Services</a>
+
+        <div class="dropdown">
+          <a href="about.html">About</a>
+          <a href="buyers.html">Buyers</a>
+          <a href="sellers.html">Sellers</a>
+          <a href="builder-services.html">Builder Services</a>
+          <a href="washington.html">Washington</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="#">Winners</a>
+
+        <div class="dropdown">
+          <a href="january-winners.html">January Winners</a>
+          <a href="july-2025-winners.html">July 2025 Winners</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="#">Resources</a>
+
+        <div class="dropdown">
+          <a href="listings.html">Listings</a>
+          <a href="home-search.html">Home Search</a>
+          <a href="vendors.html">Vendors</a>
+          <a href="faqs.html">FAQs</a>
+          <a href="blog.html">Blog</a>
+        </div>
+      </div>
+
+      <a href="events.html">Events</a>
+    </nav>
+
+    <a href="index.html#contact" class="header-btn">Contact</a>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </header>
+
+  <main>
+
+    <section class="listings-hero">
+      <div class="listings-hero-content">
+        <p class="section-label">Available Listings</p>
+        <h1>Explore homes curated by Grandeur Properties.</h1>
+        <p>
+          Browse available homes, review property details, and request more information when you find a home that fits your goals.
+        </p>
+      </div>
+    </section>
+
+    <section class="listings-search-section">
+      <form class="listings-search-form" action="listings.html" method="GET">
+        <div class="search-field search-location">
+          <label>Location</label>
+          <input 
+            type="text" 
+            name="location"
+            placeholder="Enter an address, city, ZIP code, or MLS #" 
+          />
+        </div>
+
+        <div class="search-field">
+          <label>Price</label>
+          <select name="price">
+            <option value="">Any Price</option>
+            <option value="100000">$100,000+</option>
+            <option value="250000">$250,000+</option>
+            <option value="500000">$500,000+</option>
+            <option value="750000">$750,000+</option>
+            <option value="1000000">$1,000,000+</option>
+            <option value="2000000">$2,000,000+</option>
+          </select>
+        </div>
+
+        <div class="search-field">
+          <label>Beds</label>
+          <select name="beds">
+            <option value="">Any</option>
+            <option value="1">1+</option>
+            <option value="2">2+</option>
+            <option value="3">3+</option>
+            <option value="4">4+</option>
+            <option value="5">5+</option>
+          </select>
+        </div>
+
+        <div class="search-field">
+          <label>Baths</label>
+          <select name="baths">
+            <option value="">Any</option>
+            <option value="1">1+</option>
+            <option value="2">2+</option>
+            <option value="3">3+</option>
+            <option value="4">4+</option>
+          </select>
+        </div>
+
+        <div class="search-field">
+          <label>Type</label>
+          <select name="type">
+            <option value="">Property Type</option>
+            <option value="single-family">Single Family</option>
+            <option value="condo">Condo</option>
+            <option value="townhouse">Townhouse</option>
+            <option value="multi-family">Multi Family</option>
+            <option value="land">Land</option>
+            <option value="commercial">Commercial</option>
+          </select>
+        </div>
+
+        <button type="submit" class="search-btn">Search</button>
+      </form>
+    </section>
+
+    <section class="listing-results-section">
+      <div class="listing-results-heading">
+        <p class="section-label">Property Listings</p>
+        <h2 id="searchSummary">Homes available through Grandeur Properties.</h2>
+        <p>
+          This page is built so new properties can be added without changing the design. Fill each listing block with the property image, price, address, specs, description, listing credit, and source link.
+        </p>
+      </div>
+
+      <div class="listings-grid">
+
+        <!-- LISTING 1: REAL PROPERTY -->
+        <article class="listing-card">
+          <div class="listing-image">
+            <img src="images/listing1.jpg" alt="5270 Estates Dr Atlanta GA 30349" />
+            <span class="listing-status active">Active</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+
+            <h3>5270 Estates Dr, Atlanta, GA 30349</h3>
+
+            <p class="listing-specs">
+              4 Beds • 3.5 Baths • 3,599 Sq Ft
+            </p>
+
+            <p class="listing-description">
+              Elegant Atlanta home featuring a dramatic two-story grand foyer, formal dining room, sitting room, spacious living area with fireplace, large kitchen island, oversized breakfast area, generous bedrooms, and a standout primary suite.
+            </p>
+
+            <p class="listing-credit">
+              Listed by Zach Taylor Real Estate.
+            </p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 2 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 3 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 4 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 5 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 6 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 7 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 8 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 9 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 10 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 11 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 12 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 13 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 14 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 15 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 16 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 17 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 18 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 19 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LISTING 20 -->
+        <article class="listing-card">
+          <div class="listing-image listing-empty-image">
+            <span>Listing Image</span>
+          </div>
+
+          <div class="listing-card-content">
+            <p class="listing-price">Price To Be Added</p>
+            <h3>Property address will be added here.</h3>
+            <p class="listing-specs">Beds • Baths • Sq Ft</p>
+            <p class="listing-description">Add the property description here when Grandeur Properties provides the next listing.</p>
+            <p class="listing-credit">Listing credit will be added here.</p>
+
+            <div class="listing-card-actions">
+              <a href="index.html#contact" class="dark-btn">Request Details</a>
+              <a href="#" target="_blank" class="text-link">View Listing Source</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="footer-logo">
+          <span>Grandeur</span>
+          <small>Properties</small>
+        </a>
+
+        <p>
+          Premium real estate guidance for buyers, sellers, investors, and families making their next move.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Services</h4>
+        <a href="buyers.html">Buyers</a>
+        <a href="sellers.html">Sellers</a>
+        <a href="builder-services.html">Builder Services</a>
+        <a href="washington.html">Washington</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Resources</h4>
+        <a href="listings.html">Listings</a>
+        <a href="home-search.html">Home Search</a>
+        <a href="vendors.html">Vendors</a>
+        <a href="faqs.html">FAQs</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <a href="tel:+12272716158">+1 227 271 6158</a>
+        <a href="mailto:info@grandeurproperties.com">info@grandeurproperties.com</a>
+        <a href="#">United States</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Grandeur Properties. All rights reserved.</p>
+      <p>Luxury. Trust. Results.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

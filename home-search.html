@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Home Search | Grandeur Properties</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <span>Grandeur</span>
+      <small>Properties</small>
+    </a>
+
+    <nav class="navbar">
+      <div class="nav-item">
+        <a href="#">Services</a>
+
+        <div class="dropdown">
+          <a href="about.html">About</a>
+          <a href="buyers.html">Buyers</a>
+          <a href="sellers.html">Sellers</a>
+          <a href="builder-services.html">Builder Services</a>
+          <a href="washington.html">Washington</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="#">Winners</a>
+
+        <div class="dropdown">
+          <a href="january-winners.html">January Winners</a>
+          <a href="july-2025-winners.html">July 2025 Winners</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="#">Resources</a>
+
+        <div class="dropdown">
+          <a href="listings.html">Listings</a>
+          <a href="home-search.html">Home Search</a>
+          <a href="vendors.html">Vendors</a>
+          <a href="faqs.html">FAQs</a>
+          <a href="blog.html">Blog</a>
+        </div>
+      </div>
+
+      <a href="events.html">Events</a>
+    </nav>
+
+    <a href="index.html#contact" class="header-btn">Contact</a>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </header>
+
+  <main>
+
+    <section class="home-search-hero">
+      <div class="home-search-hero-content">
+        <p class="section-label">Home Search</p>
+        <h1>Search with clarity before making your next move.</h1>
+        <p>
+          Start with location, budget, bedrooms, bathrooms, and property type. Grandeur Properties makes it easier to narrow the search before taking the next step.
+        </p>
+      </div>
+    </section>
+
+    <section class="home-search-box-section">
+      <form class="home-search-box" action="listings.html" method="GET">
+        <div class="search-field search-location">
+          <label>Location</label>
+          <input 
+            type="text" 
+            name="location" 
+            placeholder="City, address, ZIP code, or MLS #" 
+          />
+        </div>
+
+        <div class="search-field">
+          <label>Price</label>
+          <select name="price">
+            <option value="">Any Price</option>
+            <option value="100000">$100,000+</option>
+            <option value="250000">$250,000+</option>
+            <option value="500000">$500,000+</option>
+            <option value="750000">$750,000+</option>
+            <option value="1000000">$1,000,000+</option>
+            <option value="2000000">$2,000,000+</option>
+          </select>
+        </div>
+
+        <div class="search-field">
+          <label>Beds</label>
+          <select name="beds">
+            <option value="">Any</option>
+            <option value="1">1+</option>
+            <option value="2">2+</option>
+            <option value="3">3+</option>
+            <option value="4">4+</option>
+            <option value="5">5+</option>
+          </select>
+        </div>
+
+        <div class="search-field">
+          <label>Baths</label>
+          <select name="baths">
+            <option value="">Any</option>
+            <option value="1">1+</option>
+            <option value="2">2+</option>
+            <option value="3">3+</option>
+            <option value="4">4+</option>
+          </select>
+        </div>
+
+        <div class="search-field">
+          <label>Type</label>
+          <select name="type">
+            <option value="">Property Type</option>
+            <option value="single-family">Single Family</option>
+            <option value="condo">Condo</option>
+            <option value="townhouse">Townhouse</option>
+            <option value="multi-family">Multi Family</option>
+            <option value="land">Land</option>
+            <option value="commercial">Commercial</option>
+          </select>
+        </div>
+
+        <button type="submit" class="search-btn">Search Homes</button>
+      </form>
+    </section>
+
+    <section class="idx-ready-section">
+      <div class="idx-ready-content">
+        <p class="section-label">IDX Ready</p>
+        <h2>Prepared for a live property search connection.</h2>
+        <p>
+          This page is built so Grandeur Properties can later connect a live IDX or MLS-powered search tool. Until then, the search form sends visitors to the Listings page.
+        </p>
+
+        <a href="listings.html" class="dark-btn">View Current Listings</a>
+      </div>
+
+      <div class="idx-placeholder">
+        <span>IDX Search Area</span>
+        <h3>Live MLS search can be embedded here later.</h3>
+        <p>
+          When the IDX provider is ready, the embed code or search widget can be placed in this section without rebuilding the page.
+        </p>
+      </div>
+    </section>
+
+    <section class="search-guidance-section">
+      <div class="search-guidance-card">
+        <span>01</span>
+        <h3>Search Smarter</h3>
+        <p>
+          Start with your preferred location, price range, bedrooms, bathrooms, and property type before comparing homes.
+        </p>
+      </div>
+
+      <div class="search-guidance-card">
+        <span>02</span>
+        <h3>Review Details</h3>
+        <p>
+          Look beyond photos. Review square footage, layout, condition, location, and overall ownership costs.
+        </p>
+      </div>
+
+      <div class="search-guidance-card">
+        <span>03</span>
+        <h3>Request Guidance</h3>
+        <p>
+          When a property feels right, Grandeur Properties can help review the next steps with confidence.
+        </p>
+      </div>
+    </section>
+
+    <section class="home-search-cta">
+      <div>
+        <p class="section-label">Need Help Searching?</p>
+        <h2>Let Grandeur Properties help narrow the options.</h2>
+        <p>
+          Share what you are looking for, and the team can help identify homes that match your goals.
+        </p>
+      </div>
+
+      <a href="index.html#contact" class="light-btn">Contact The Team</a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="footer-logo">
+          <span>Grandeur</span>
+          <small>Properties</small>
+        </a>
+
+        <p>
+          Premium real estate guidance for buyers, sellers, investors, and families making their next move.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Services</h4>
+        <a href="buyers.html">Buyers</a>
+        <a href="sellers.html">Sellers</a>
+        <a href="builder-services.html">Builder Services</a>
+        <a href="washington.html">Washington</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Resources</h4>
+        <a href="listings.html">Listings</a>
+        <a href="home-search.html">Home Search</a>
+        <a href="vendors.html">Vendors</a>
+        <a href="faqs.html">FAQs</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <a href="tel:+12272716158">+1 227 271 6158</a>
+        <a href="mailto:info@grandeurproperties.com">info@grandeurproperties.com</a>
+        <a href="#">United States</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Grandeur Properties. All rights reserved.</p>
+      <p>Luxury. Trust. Results.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
